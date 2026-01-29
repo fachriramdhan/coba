@@ -1,0 +1,1021 @@
+<!doctype html>
+<html lang="id" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fachri Ramdhan | Software Engineer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              darkBg: "#0f172a",
+              lightBg: "#f8fafc",
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+      body {
+        transition: background 0.5s ease;
+        background-attachment: fixed;
+      }
+
+      /* Gradient Mode Gelap */
+      .dark body {
+        background: radial-gradient(
+          circle at top left,
+          #2d1b33 0%,
+          #11131f 40%,
+          #000000 100%
+        );
+      }
+
+      /* Gradient Mode Terang */
+      html:not(.dark) body {
+        background: radial-gradient(
+          circle at top left,
+          #e0e7ff 0%,
+          #f1f5f9 40%,
+          #ffffff 100%
+        );
+      }
+
+      .glass-card {
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        transition: all 0.3s ease;
+      }
+
+      /* Custom Scrollbar */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      .card-hover {
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      .card-hover:hover {
+        transform: translateY(-8px);
+      }
+
+      .tech-badge {
+        font-size: 10px;
+        padding: 4px 10px;
+        background: rgba(16, 185, 129, 0.1);
+        color: rgb(16, 185, 129);
+        border-radius: 8px;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body
+    class="min-h-screen lg:h-screen overflow-y-auto lg:overflow-hidden selection:bg-green-500/30"
+  >
+    <!-- Container Utama -->
+    <div
+      class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-16 h-full lg:h-full"
+    >
+      <div
+        class="flex flex-col lg:flex-row gap-8 lg:gap-12 h-auto lg:h-full overflow-y-auto lg:overflow-visible"
+      >
+        <!-- HEADER SECTION (Sidebar di Desktop) -->
+        <aside class="w-full lg:w-[380px] flex-shrink-0 lg:h-auto">
+          <!-- Avatar Section -->
+          <div class="relative flex justify-center z-20 mb-6 lg:mb-0">
+            <div
+              class="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 bg-gradient-to-tr from-yellow-400 to-orange-500 rounded-[35px] sm:rounded-[45px] flex items-center justify-center overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.3)] dark:shadow-[0_25px_60px_rgba(0,0,0,0.6)] border-4 border-white dark:border-black/20"
+            >
+              <img
+                src="https://img.freepik.com/premium-vector/boy-with-hoodie-his-head_1230457-36710.jpg?semt=ais_hybrid&w=740&q=80"
+                class="w-full h-full object-cover scale-110"
+                alt="Avatar Fachri"
+              />
+            </div>
+          </div>
+
+          <!-- Bio Info Card -->
+          <div
+            class="glass-card bg-white/60 dark:bg-white/5 border border-white dark:border-white/10 rounded-[35px] sm:rounded-[45px] lg:-mt-20 lg:pt-28 pt-8 pb-8 sm:pb-10 px-6 sm:px-8 text-center shadow-xl dark:shadow-2xl relative"
+          >
+            <!-- Toggle Mode Button -->
+            <button
+              onclick="toggleTheme()"
+              class="absolute top-4 lg:top-20 right-4 lg:right-5 w-10 h-10 flex items-center justify-center rounded-full bg-slate-200 dark:bg-white/10 text-slate-700 dark:text-yellow-400 transition-all hover:scale-110 active:scale-90"
+            >
+              <i id="theme-icon" class="fas fa-moon"></i>
+            </button>
+
+            <h1
+              class="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white"
+            >
+              Fachri Ramdhan
+            </h1>
+            <p
+              class="text-green-600 dark:text-green-400 text-xs sm:text-sm font-semibold mt-2 tracking-wide"
+            >
+              Software Engineer
+            </p>
+
+            <!-- Bio Singkat -->
+            <p
+              class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-4 sm:mt-5 leading-relaxed px-2 text-justify"
+            >
+              Passionate about building scalable web applications and solving
+              complex problems with clean, efficient code. Specialized in
+              full-stack development with modern technologies.
+            </p>
+
+            <!-- Info List -->
+            <div
+              class="mt-6 sm:mt-7 space-y-3 text-left inline-block w-full max-w-[280px] mx-auto"
+            >
+              <!-- Jurusan Kuliah -->
+              <div
+                class="flex items-center gap-3 text-slate-600 dark:text-slate-300 text-xs sm:text-sm"
+              >
+                <span
+                  class="w-8 h-8 flex items-center justify-center bg-slate-200 dark:bg-white/10 rounded-full shrink-0"
+                >
+                  <i class="fas fa-user-graduate text-emerald-500"></i>
+                </span>
+                <span class="font-medium">S1 Teknologi Informasi</span>
+              </div>
+
+              <!-- Location -->
+              <div
+                class="flex items-center gap-3 text-slate-600 dark:text-slate-300 text-xs sm:text-sm"
+              >
+                <span
+                  class="w-8 h-8 flex items-center justify-center bg-slate-200 dark:bg-white/10 rounded-full shrink-0"
+                >
+                  <i class="fas fa-map-marker-alt text-red-500"></i>
+                </span>
+                <span class="font-medium">Jakarta, Indonesia</span>
+              </div>
+
+              <!-- Available for Hire -->
+              <div
+                class="flex items-center gap-3 text-slate-600 dark:text-slate-300 text-xs sm:text-sm"
+              >
+                <span
+                  class="w-8 h-8 flex items-center justify-center bg-slate-200 dark:bg-white/10 rounded-full shrink-0"
+                >
+                  <span
+                    class="w-2 h-2 bg-green-500 rounded-full animate-pulse"
+                  ></span>
+                </span>
+                <span class="font-semibold text-green-600 dark:text-green-400"
+                  >Available for Hire</span
+                >
+              </div>
+            </div>
+
+            <!-- Download CV Button -->
+            <a
+              href="cv.pdf"
+              download
+              class="mt-6 sm:mt-7 w-full inline-flex items-center justify-center gap-2 bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-6 py-3 rounded-2xl font-bold text-sm hover:scale-105 active:scale-95 transition-all shadow-lg hover:shadow-xl"
+            >
+              <i class="fas fa-download"></i>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <!-- Copyright Text -->
+          <p
+            class="hidden lg:block text-[12px] text-slate-500 text-center mt-2 dark:text-slate-400"
+          >
+            © 2026 Fachri Ramdhan. All rights reserved.
+          </p>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main
+          class="flex-1 space-y-5 sm:space-y-6 lg:space-y-7 overflow-y-auto lg:overflow-y-auto pr-2 no-scrollbar pb-8 lg:pb-0"
+        >
+          <!-- Section: Social Links -->
+          <div class="grid grid-cols-5 gap-3 sm:gap-4">
+            <!-- GitHub -->
+            <a
+              href="https://github.com/fachriramdhan"
+              target="_blank"
+              class="glass-card bg-white/40 dark:bg-white/5 border border-white/60 dark:border-white/10 rounded-2xl sm:rounded-3xl p-3 sm:p-4 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 shadow-sm group"
+            >
+              <div
+                class="w-6 h-6 sm:w-7 sm:h-7 flex items-center justify-center"
+              >
+                <img
+                  src="img/github.png"
+                  alt="GitHub"
+                  class="w-full h-full object-contain transition duration-300 dark:invert dark:brightness-200 group-hover:scale-110"
+                />
+              </div>
+
+              <span
+                class="text-[9px] sm:text-[10px] uppercase font-bold text-slate-800 dark:text-white tracking-tight group-hover:text-blue-500"
+              >
+                GitHub
+              </span>
+            </a>
+
+            <!-- Instagram -->
+            <a
+              href="https://instagram.com/fachriramdhano"
+              target="_blank"
+              class="glass-card bg-white/40 dark:bg-white/5 border border-white/60 dark:border-white/10 rounded-2xl sm:rounded-3xl p-3 sm:p-4 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 shadow-sm group"
+            >
+              <div
+                class="w-6 h-6 sm:w-7 sm:h-7 flex items-center justify-center"
+              >
+                <img
+                  src="img/ig.png"
+                  alt="Instagram"
+                  class="w-full h-full object-contain"
+                />
+              </div>
+              <span
+                class="text-[9px] sm:text-[10px] uppercase font-bold text-slate-800 dark:text-white tracking-tight group-hover:text-pink-500"
+              >
+                Instagram
+              </span>
+            </a>
+
+            <!-- Medium -->
+            <a
+              href="https://medium.com/@username"
+              target="_blank"
+              class="glass-card bg-white/40 dark:bg-white/5 border border-white/60 dark:border-white/10 rounded-2xl sm:rounded-3xl p-3 sm:p-4 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 shadow-sm group"
+            >
+              <div
+                class="w-6 h-6 sm:w-7 sm:h-7 flex items-center justify-center"
+              >
+                <img
+                  src="img/medium.png"
+                  alt="Medium"
+                  class="w-full h-full object-contain transition duration-300 dark:invert dark:brightness-200"
+                />
+              </div>
+
+              <span
+                class="text-[9px] sm:text-[10px] uppercase font-bold text-slate-800 dark:text-white tracking-tight group-hover:text-green-500"
+              >
+                Medium
+              </span>
+            </a>
+            <!-- Twitter / X -->
+            <a
+              href="https://twitter.com/R4mdhana"
+              target="_blank"
+              class="glass-card bg-white/40 dark:bg-white/5 border border-white/60 dark:border-white/10 rounded-2xl sm:rounded-3xl p-3 sm:p-4 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 shadow-sm group"
+            >
+              <div
+                class="w-6 h-6 sm:w-7 sm:h-7 flex items-center justify-center"
+              >
+                <img
+                  src="img/X.png"
+                  alt="Twitter"
+                  class="w-full h-full object-contain transition duration-300 dark:invert dark:brightness-200"
+                />
+              </div>
+
+              <span
+                class="text-[9px] sm:text-[10px] uppercase font-bold text-slate-800 dark:text-white tracking-tight group-hover:text-blue-500"
+              >
+                Twitter
+              </span>
+            </a>
+            <!-- TikTok -->
+            <a
+              href="https://tiktok.com/@fachriramdhan"
+              target="_blank"
+              class="glass-card bg-white/40 dark:bg-white/5 border border-white/60 dark:border-white/10 rounded-2xl sm:rounded-3xl p-3 sm:p-4 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 shadow-sm group"
+            >
+              <div
+                class="w-6 h-6 sm:w-7 sm:h-7 flex items-center justify-center"
+              >
+                <img
+                  src="img/tik.png"
+                  alt="TikTok"
+                  class="w-full h-full object-contain transition duration-300 dark:invert dark:brightness-200"
+                />
+              </div>
+
+              <span
+                class="text-[9px] sm:text-[10px] uppercase font-bold text-slate-800 dark:text-white tracking-tight group-hover:text-cyan-500"
+              >
+                TikTok
+              </span>
+            </a>
+          </div>
+
+          <!-- Section: Connect -->
+          <div class="grid grid-cols-2 gap-3 sm:gap-4">
+            <!-- Email Me -->
+            <a
+              href="mailto:fachriramdhan04@gmail.com"
+              class="glass-card card-hover bg-white/60 dark:bg-white/5 border border-white dark:border-white/10 rounded-[24px] sm:rounded-[28px] p-4 sm:p-5 flex items-center justify-between group shadow-sm"
+            >
+              <div class="flex items-center gap-3 sm:gap-4">
+                <!-- Icon Email (Image) -->
+                <div
+                  class="w-10 h-10 sm:w-12 sm:h-12 bg-red-200 dark:bg-slate-800 rounded-xl sm:rounded-2xl flex items-center justify-center shadow-lg shrink-0"
+                >
+                  <img
+                    src="img/email.png"
+                    alt="Email"
+                    class="w-5 h-5 sm:w-6 sm:h-6 object-contain transition duration-300 group-hover:scale-110"
+                  />
+                </div>
+
+                <span
+                  class="text-xs sm:text-sm font-bold text-slate-800 dark:text-white"
+                >
+                  Email Me
+                </span>
+              </div>
+
+              <!-- Arrow (Font Awesome - Tetap) -->
+              <i
+                class="fas fa-arrow-right text-xs text-slate-400 group-hover:text-green-500 transition duration-300 group-hover:translate-x-1"
+              ></i>
+            </a>
+
+            <!-- LinkedIn -->
+            <a
+              href="https://linkedin.com/in/fachriramdhan"
+              target="_blank"
+              class="glass-card card-hover bg-white/60 dark:bg-white/5 border border-white dark:border-white/10 rounded-[24px] sm:rounded-[28px] p-4 sm:p-5 flex items-center justify-between group shadow-sm"
+            >
+              <div class="flex items-center gap-3 sm:gap-4">
+                <!-- Icon LinkedIn (Image) -->
+                <div
+                  class="w-10 h-10 sm:w-12 sm:h-12 bg-[#0077b5] rounded-xl sm:rounded-2xl flex items-center justify-center shadow-lg shrink-0"
+                >
+                  <img
+                    src="img/linkedi.webp"
+                    alt="LinkedIn"
+                    class="w-5 h-5 sm:w-6 sm:h-6 object-contain transition duration-300 group-hover:scale-110"
+                  />
+                </div>
+
+                <span
+                  class="text-xs sm:text-sm font-bold text-slate-800 dark:text-white"
+                >
+                  LinkedIn
+                </span>
+              </div>
+
+              <!-- Arrow (Font Awesome - Tetap) -->
+              <i
+                class="fas fa-arrow-right text-xs text-slate-400 group-hover:text-green-500 transition duration-300 group-hover:translate-x-1"
+              ></i>
+            </a>
+          </div>
+
+          <!-- Section: Featured Projects -->
+          <div class="space-y-3 sm:space-y-4">
+            <div class="flex justify-between items-center px-1 sm:px-2">
+              <h2
+                class="text-[10px] sm:text-xs md:text-sm font-black uppercase tracking-[0.2em] sm:tracking-[0.3em] text-slate-400 dark:text-slate-500"
+              >
+                Projects
+              </h2>
+              <span
+                class="text-[9px] sm:text-[10px] text-slate-500 animate-pulse flex items-center gap-1 lg:hidden"
+              >
+                GESER <i class="fas fa-arrow-right"></i>
+              </span>
+            </div>
+
+            <!-- Container  -->
+            <div
+              class="flex lg:grid lg:grid-cols-2 overflow-x-auto lg:overflow-visible gap-4 no-scrollbar pb-6 lg:pb-0 snap-x snap-mandatory lg:snap-none px-1 sm:px-2"
+            >
+              <div
+                class="flex-shrink-0 w-[280px] sm:w-[320px] lg:w-auto snap-start"
+              >
+                <div
+                  class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 block relative overflow-hidden h-full shadow-sm hover:border-slate-400 dark:hover:border-slate-600 transition-colors"
+                >
+                  <div class="flex flex-col h-full">
+                    <div
+                      class="relative rounded-xl overflow-hidden border border-slate-100 dark:border-slate-800"
+                    >
+                      <img
+                        src="img/bovineeye.png"
+                        alt="BovineEye-AI"
+                        class="w-full h-40 object-cover sm:h-48"
+                      />
+                    </div>
+
+                    <div class="mt-5 flex flex-col flex-grow">
+                      <div class="flex justify-between items-start">
+                        <h3
+                          class="text-base sm:text-lg font-bold text-slate-900 dark:text-white"
+                        >
+                          BovineEye-AI
+                        </h3>
+                        <div class="flex gap-3 text-slate-500">
+                          <a
+                            href="https://github.com/username/project"
+                            target="_blank"
+                            class="hover:text-slate-900 dark:hover:text-white"
+                            title="View Source Code"
+                          >
+                            <i class="fab fa-github text-lg"></i>
+                          </a>
+                          <!-- <a
+                            href="#"
+                            target="_blank"
+                            class="hover:text-slate-900 dark:hover:text-white"
+                            title="Live Demo"
+                          >
+                            <i class="fas fa-external-link-alt text-sm"></i>
+                          </a> -->
+                        </div>
+                      </div>
+
+                      <p
+                        class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed"
+                      >
+                        AI-powered computer vision system for early detection of
+                        bovine pink eye using deep learning (YOLOv4).
+                      </p>
+
+                      <div class="flex flex-wrap gap-2 mt-5">
+                        <span
+                          class="px-2 py-1 text-[10px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 rounded border border-slate-200 dark:border-slate-700"
+                          >Python</span
+                        >
+                        <span
+                          class="px-2 py-1 text-[10px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 rounded border border-slate-200 dark:border-slate-700"
+                          >YOLOv4</span
+                        >
+                        <span
+                          class="px-2 py-1 text-[10px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 rounded border border-slate-200 dark:border-slate-700"
+                          >OpenCV</span
+                        >
+                        <span
+                          class="px-2 py-1 text-[10px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 rounded border border-slate-200 dark:border-slate-700"
+                          >Flask</span
+                        >
+                        <span
+                          class="px-2 py-1 text-[10px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 rounded border border-slate-200 dark:border-slate-700"
+                          >TailwindCSS</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Spacer (hanya untuk mobile) -->
+              <div class="flex-shrink-0 w-4 lg:hidden"></div>
+            </div>
+          </div>
+
+          <!-- Section: Work Experience -->
+          <div class="space-y-3 sm:space-y-4">
+            <div class="flex justify-between items-center px-1 sm:px-2">
+              <h2
+                class="text-[10px] sm:text-xs md:text-sm font-black uppercase tracking-[0.2em] sm:tracking-[0.3em] text-slate-400 dark:text-slate-500"
+              >
+                Work Experience
+              </h2>
+              <span
+                class="text-[9px] sm:text-[10px] text-slate-500 animate-pulse flex items-center gap-1 xl:hidden"
+              >
+                GESER <i class="fas fa-arrow-right"></i>
+              </span>
+            </div>
+
+            <!-- Container Slide (Horizontal di Mobile/Tablet, Grid di Desktop XL) -->
+            <div
+              class="flex xl:grid xl:grid-cols-3 overflow-x-auto xl:overflow-visible gap-4 no-scrollbar pb-6 xl:pb-0 snap-x snap-mandatory xl:snap-none px-1 sm:px-2"
+            >
+              <!-- PT. Mattel Indonesia -->
+              <div
+                class="flex-shrink-0 w-[240px] sm:w-[280px] xl:w-auto snap-start"
+              >
+                <div
+                  class="glass-card bg-white/40 dark:bg-white/5 border border-white/20 dark:border-white/10 rounded-[28px] sm:rounded-[32px] p-5 sm:p-6 shadow-sm flex flex-col gap-2 hover:shadow-lg transition-all relative overflow-hidden h-full"
+                >
+                  <!-- Background Image -->
+                  <div
+                    class="absolute inset-0 opacity-10 dark:opacity-5 bg-no-repeat bg-right bg-contain pointer-events-none"
+                    style="
+                      background-image: url(&quot;https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Mattel_%282019%29.svg/960px-Mattel_%282019%29.svg.png&quot;);
+                    "
+                  ></div>
+
+                  <!-- Content (tetap di depan) -->
+                  <h3
+                    class="text-sm font-bold text-slate-800 dark:text-white truncate relative z-10"
+                  >
+                    PT. Mattel Indonesia
+                  </h3>
+                  <span
+                    class="text-[10px] sm:text-[11px] text-slate-500 uppercase font-semibold relative z-10"
+                  >
+                    IoT Technician System
+                  </span>
+                </div>
+              </div>
+
+              <!-- PT. Brothersindo Saudara Sejati -->
+              <div
+                class="flex-shrink-0 w-[240px] sm:w-[280px] xl:w-auto snap-start"
+              >
+                <div
+                  class="glass-card bg-white/40 dark:bg-white/5 border border-white/20 dark:border-white/10 rounded-[28px] sm:rounded-[32px] p-5 sm:p-6 shadow-sm flex flex-col gap-2 hover:shadow-lg transition-all relative overflow-hidden h-full"
+                >
+                  <!-- Background Image -->
+                  <div
+                    class="absolute inset-0 opacity-10 dark:opacity-5 bg-no-repeat bg-right bg-contain pointer-events-none"
+                    style="
+                      background-image: url(&quot;https://brothersindo.co.id/v6/upin-ipin.png&quot;);
+                    "
+                  ></div>
+
+                  <!-- Content (tetap di depan) -->
+                  <h3
+                    class="text-sm font-bold text-slate-800 dark:text-white truncate relative z-10"
+                  >
+                    PT. Brothersindo Saudara S
+                  </h3>
+                  <span
+                    class="text-[10px] sm:text-[11px] text-slate-500 uppercase font-semibold relative z-10"
+                  >
+                    HR Administration
+                  </span>
+                </div>
+              </div>
+
+              <!-- PT. Delta Tekno Perkasa -->
+              <div
+                class="flex-shrink-0 w-[240px] sm:w-[280px] xl:w-auto snap-start"
+              >
+                <div
+                  class="glass-card bg-white/40 dark:bg-white/5 border border-white/20 dark:border-white/10 rounded-[28px] sm:rounded-[32px] p-5 sm:p-6 shadow-sm flex flex-col gap-2 hover:shadow-lg transition-all relative overflow-hidden h-full"
+                >
+                  <!-- Background Image -->
+                  <div
+                    class="absolute inset-0 opacity-10 dark:opacity-5 bg-no-repeat bg-right bg-contain pointer-events-none"
+                    style="
+                      background-image: url(&quot;https://deltatekno.co.id/wp-content/uploads/2021/10/WhatsApp-Image-2021-10-26-at-08.38.16-1024x1024-transformed.png&quot;);
+                    "
+                  ></div>
+
+                  <!-- Content (tetap di depan) -->
+                  <h3
+                    class="text-sm font-bold text-slate-800 dark:text-white truncate relative z-10"
+                  >
+                    PT. Delta Tekno Perkasa
+                  </h3>
+                  <span
+                    class="text-[10px] sm:text-[11px] text-slate-500 uppercase font-semibold relative z-10"
+                  >
+                    Staff IT & Admin Operasional
+                  </span>
+                </div>
+              </div>
+
+              <!-- Spacer (hanya untuk mobile) -->
+              <div class="flex-shrink-0 w-4 xl:hidden"></div>
+            </div>
+          </div>
+
+          <!-- Section: Tech Stack -->
+          <div class="space-y-6 sm:space-y-8 px-2">
+            <h2
+              class="text-[10px] sm:text-xs md:text-sm font-black uppercase tracking-[0.2em] sm:tracking-[0.3em] text-slate-400 dark:text-slate-500"
+            >
+              Tech Stack
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="flex-shrink-0 w-full snap-start">
+                <div
+                  class="glass-card bg-white/40 dark:bg-white/5 border border-white/20 dark:border-white/10 rounded-[28px] sm:rounded-[32px] p-5 sm:p-6 shadow-sm flex flex-col gap-3 hover:shadow-lg transition-all relative overflow-hidden"
+                >
+                  <div
+                    class="absolute inset-0 flex items-center justify-center opacity-10 dark:opacity-5 text-[28px] sm:text-6xl font-extrabold uppercase text-slate-400 dark:text-white select-none pointer-events-none"
+                  >
+                    Frontend
+                  </div>
+
+                  <div
+                    class="flex gap-3 overflow-x-auto no-scrollbar snap-x snap-mandatory"
+                  >
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/html.webp"
+                        alt="HTML"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >HTML</span
+                      >
+                    </div>
+
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/css.png"
+                        alt="CSS"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >CSS</span
+                      >
+                    </div>
+
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/js.png"
+                        alt="JavaScript"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >JavaScript</span
+                      >
+                    </div>
+
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/reactjs.png"
+                        alt="ReactJS"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >ReactJS</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex-shrink-0 w-full snap-start">
+                <div
+                  class="glass-card bg-white/40 dark:bg-white/5 border border-white/20 dark:border-white/10 rounded-[28px] sm:rounded-[32px] p-5 sm:p-6 shadow-sm flex flex-col gap-3 hover:shadow-lg transition-all relative overflow-hidden"
+                >
+                  <div
+                    class="absolute inset-0 flex items-center justify-center opacity-10 dark:opacity-5 text-[28px] sm:text-6xl font-extrabold uppercase text-slate-400 dark:text-white select-none pointer-events-none"
+                  >
+                    Backend
+                  </div>
+                  <div
+                    class="flex gap-3 overflow-x-auto no-scrollbar snap-x snap-mandatory"
+                  >
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/py.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                        alt="Python"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >Python</span
+                      >
+                    </div>
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/django.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                        alt="Django"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >Django</span
+                      >
+                    </div>
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/flask.webp"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform dark:invert"
+                        alt="Flask"
+                      />
+
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >Flask</span
+                      >
+                    </div>
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/laravel.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                        alt="Laravel"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >Laravel</span
+                      >
+                    </div>
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/aspnet.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                        alt="ASP.NET"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >ASP.NET</span
+                      >
+                    </div>
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/csharp.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                        alt="C#"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >C#</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex-shrink-0 w-full snap-start">
+                <div
+                  class="glass-card bg-white/40 dark:bg-white/5 border border-white/20 dark:border-white/10 rounded-[28px] sm:rounded-[32px] p-5 sm:p-6 shadow-sm flex flex-col gap-3 hover:shadow-lg transition-all relative overflow-hidden"
+                >
+                  <div
+                    class="absolute inset-0 flex items-center justify-center opacity-10 dark:opacity-5 text-[28px] sm:text-6xl font-extrabold uppercase text-slate-400 dark:text-white select-none pointer-events-none"
+                  >
+                    Database
+                  </div>
+                  <div
+                    class="flex gap-3 overflow-x-auto no-scrollbar snap-x snap-mandatory"
+                  >
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/mysql.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                        alt="MySQL"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >MySQL</span
+                      >
+                    </div>
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/sqlserver.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                        alt="SQL Server"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >SQL Server</span
+                      >
+                    </div>
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/postgresql.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                        alt="PostgreSQL"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >PostgreSQL</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex-shrink-0 w-full snap-start">
+                <div
+                  class="glass-card bg-white/40 dark:bg-white/5 border border-white/20 dark:border-white/10 rounded-[28px] sm:rounded-[32px] p-5 sm:p-6 shadow-sm flex flex-col gap-3 hover:shadow-lg transition-all relative overflow-hidden"
+                >
+                  <div
+                    class="absolute inset-0 flex items-center justify-center opacity-10 dark:opacity-5 text-[28px] sm:text-6xl font-extrabold uppercase text-slate-400 dark:text-white select-none pointer-events-none"
+                  >
+                    Tools
+                  </div>
+                  <div
+                    class="flex gap-3 overflow-x-auto no-scrollbar snap-x snap-mandatory"
+                  >
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/docker.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                        alt="Docker"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >Docker</span
+                      >
+                    </div>
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/kubernetes.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                        alt="Kubernetes"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >Kubernetes</span
+                      >
+                    </div>
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/git.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                        alt="Git"
+                      />
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >Git</span
+                      >
+                    </div>
+                    <div
+                      class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                    >
+                      <img
+                        src="img/github.png"
+                        class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform dark:invert"
+                        alt="GitHub"
+                      />
+
+                      <span
+                        class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                        >GitHub</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex-shrink-0 w-full snap-start">
+              <div
+                class="glass-card bg-white/40 dark:bg-white/5 border border-white/20 dark:border-white/10 rounded-[28px] sm:rounded-[32px] p-5 sm:p-6 shadow-sm flex flex-col gap-3 hover:shadow-lg transition-all relative overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 flex items-center justify-center opacity-10 dark:opacity-5 text-[28px] sm:text-6xl font-extrabold uppercase text-slate-400 dark:text-white select-none pointer-events-none"
+                >
+                  Internet of Things
+                </div>
+                <div
+                  class="flex gap-3 overflow-x-auto no-scrollbar snap-x snap-mandatory"
+                >
+                  <div
+                    class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                  >
+                    <img
+                      src="img/arduino.png"
+                      class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                      alt="Arduino"
+                    />
+                    <span
+                      class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                      >Arduino</span
+                    >
+                  </div>
+                  <div
+                    class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                  >
+                    <img
+                      src="img/pi.webp"
+                      class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                      alt="Raspberry Pi"
+                    />
+                    <span
+                      class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                      >Raspberry Pi</span
+                    >
+                  </div>
+                  <div
+                    class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                  >
+                    <img
+                      src="img/indusoftws.webp"
+                      class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                      alt="Indusoft"
+                    />
+                    <span
+                      class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                      >Indusoft</span
+                    >
+                  </div>
+                  <div
+                    class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                  >
+                    <img
+                      src="img/rootcloud.png"
+                      class="w-8 h-8 sm:w-10 sm:h-8 object-contain group-hover:scale-110 transition-transform dark:invert"
+                      alt="RootCloud"
+                    />
+
+                    <span
+                      class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                      >RootCloud</span
+                    >
+                  </div>
+                  <div
+                    class="flex flex-col items-center gap-1 flex-shrink-0 w-[50px] sm:w-[60px] group cursor-default snap-start"
+                  >
+                    <img
+                      src="img/mqtt.png"
+                      class="w-6 h-6 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform"
+                      alt="MQTT"
+                    />
+                    <span
+                      class="text-[8px] sm:text-[9px] font-bold text-slate-400 text-center"
+                      >MQTT</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Spacing -->
+          <div class="h-4"></div>
+        </main>
+      </div>
+    </div>
+
+    <!-- Script Theme Toggle -->
+    <script>
+      const html = document.documentElement;
+      const themeIcon = document.getElementById("theme-icon");
+
+      // Cek preferensi user sebelumnya
+      if (localStorage.getItem("theme") === "light") {
+        html.classList.remove("dark");
+        themeIcon.classList.replace("fa-moon", "fa-sun");
+      }
+
+      function toggleTheme() {
+        if (html.classList.contains("dark")) {
+          html.classList.remove("dark");
+          themeIcon.classList.replace("fa-moon", "fa-sun");
+          localStorage.setItem("theme", "light");
+        } else {
+          html.classList.add("dark");
+          themeIcon.classList.replace("fa-sun", "fa-moon");
+          localStorage.setItem("theme", "dark");
+        }
+      }
+    </script>
+  </body>
+</html>
